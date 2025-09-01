@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.venv/
+env/
+venv/
+*.sqlite3
+
+# Logs
+*.log
+
+# Misc
+.DS_Store
+*.egg-info/
+dist/
+build/
+
+# Secrets
+player_ids.json
+codes_history.json
